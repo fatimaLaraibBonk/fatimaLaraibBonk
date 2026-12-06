@@ -1,53 +1,61 @@
-# Hey, I'm Fatima 👋
+<div align="center">
 
-This is my GitHub page, you can look around and check out some of my projects or repositories.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Fatima%20Laraib&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Science%20Student%20%7C%20FAST%20NUCES%2C%20Islamabad&descAlignY=58&descSize=16" width="100%"/>
 
-## Introduction 
-Currently I am a student at FAST NUCES, Islamabad with 2 years left till graduation. I've done a few internships that you can check out on my CV/LinkedIn or my portfolio. 
-Long-term, I'm aiming toward public-sector / government work.  I like the idea of building things that actually serve people rather than chasing another growth metric. But I appreciate the opportunities in private sector as well that offer me experience, skills and the chance to get to work on meaningful projects. 
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=8A2BE2&center=true&vCenter=true&width=600&lines=Data+Science+Student;Data+Analysis+%26+Visualisation;AI%2FML+Models;Building+Data+Pipelines;Open+Source+Intelligence+(OSINT);Technology+that+serves+people" alt="Typing animation"/>
+</a>
 
-## Achievements 
-- Gold Medalist
-- Dean's and Rector's listed
+<br/>
 
-## 🌱 Interests
-- Data Analysis and Visualisation
-- Open Source Intelligence
-- AI/ML models
-- Building Data Pipelines
-- GeoGuessr 
+<a href="https://fatimalaraibportfolio.vercel.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/fatima-laraib/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:fatimalaraib06@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-## 🛠️ Tools/Tech
-- SQL
-- Python
-- CPP
-- Vercel
-- React
-- HTML/CSS
-- D3.js
-
-## 🌐 Explore My Portfolio
-
-<p align="center">
-  <a href="https://fatimalaraibportfolio.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-</p>
+</div>
 
 ---
 
-## 📫 Find me
+## About Me
+
+I'm a Data Science student at **FAST NUCES, Islamabad**, with two years left until graduation. I've completed several internships, details of which are on my [LinkedIn](https://www.linkedin.com/in/fatima-laraib/) and [portfolio](https://fatimalaraibportfolio.vercel.app/).
+
+My long-term goal is public-sector and government work. I'm drawn to using data and technology to build things that serve people rather than chasing growth metrics. I also value what the private sector offers: experience, skills, and the chance to work on meaningful projects.
+
+## Achievements
+
+🏅 Gold Medalist  
+🎓 Dean's and Rector's Honour Lists
+
+## Interests
+
+| | |
+|---|---|
+| 📊 Data Analysis & Visualisation | 🤖 AI / ML Models |
+| 🔧 Building Data Pipelines | 🔍 Open Source Intelligence |
+| 🌍 GeoGuessr | |
+
+## Tech Stack
 
 <p align="center">
-  <a href="mailto:fatimalaraib06@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/fatima-laraib/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+  <img src="https://skillicons.dev/icons?i=python,cpp,mysql,react,html,css,d3,vercel&theme=dark" />
 </p>
 
----
+## GitHub Activity
 
-*Boohoo*
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=fatimaLaraibBonk&show_icons=true&theme=radical&hide_border=true" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fatimaLaraibBonk&layout=compact&theme=radical&hide_border=true" height="160"/>
+</p>
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fatimaLaraibBonk&theme=react-dark&hide_border=true" width="100%"/>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
